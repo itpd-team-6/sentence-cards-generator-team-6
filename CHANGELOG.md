@@ -5,6 +5,29 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.5.0](https://github.com/itpd-team-6/sentence-cards-generator-team-6/releases/tag/v0.5.0) - 2026-11-29
+
+### Added
+
+- The Reorder box has a "Study ahead" control on the line of the cards due later: a number from 1 to the number of those cards and an "Add to today" button that brings the cards due soonest to the end of the cards due today ([DEC-091](docs/decisions.md#dec-091)).
+- The Texts tab has the sub-tabs "Add cards from a text", open by default, and "Your texts", and the languages are below the text field with a line that says what they are for.
+- Texts can be archived and restored: Your texts has the tabs "Active" and "Archived", and Your cards lists the cards of archived texts under the status "Archived text" ([DEC-075](docs/decisions.md#dec-075)).
+
+### Changed
+
+- When the sentences are made on the text page, the text field is cleared and a brief instruction is shown.
+- On a window as narrow as a phone screen, a card shows its whole sentence.
+- The language pair is shown with full language names, and every button of the selection bar has an icon.
+- The button that shows the translation in a study session says "Show answer".
+- The search in Your cards looks only in the cards, and Enter no longer ticks decks or texts.
+- A card whose word is no longer marked in its text is not deleted: it stays linked to the text and shows "Not marked in the text" ([DEC-076](docs/decisions.md#dec-076)).
+- A failed action shows its message where the action was, and the library menu closes when the learner presses outside it.
+- The database has a new migration that adds the archive state of a text and the mark state of a word; existing texts start as active and existing marks as marked, so no card changes.
+
+### Removed
+
+- The green API indicator and the icon with layers on the cards.
+
 ## [0.4.1](https://github.com/itpd-team-6/sentence-cards-generator-team-6/releases/tag/v0.4.1) - 2026-11-21
 
 ### Changed

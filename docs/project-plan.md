@@ -142,6 +142,16 @@ A learner can set a daily limit of new and review cards and ask for more cards w
 
 #### REL-09
 
+- **Released:** [v0.5.0](https://github.com/itpd-team-6/sentence-cards-generator-team-6/releases/tag/v0.5.0) on 2026-11-29.
+- **Checked QRs:** None
+
+  The [testing plan](#quality-requirement-testing-plan) carries each test's result.
+
+- **Checked UATs:**
+  - [UAT-01](user-acceptance-tests.md#uat-01), run in [SPRINT-09](#sprint-09)
+  - [UAT-02](user-acceptance-tests.md#uat-02), run in [SPRINT-09](#sprint-09)
+  - [UAT-03](user-acceptance-tests.md#uat-03), run in [SPRINT-09](#sprint-09)
+
 ### SPRINT-10
 
 Provisional goal: The Customer takes over the deployed product on a tagged release, with the handoff package.
