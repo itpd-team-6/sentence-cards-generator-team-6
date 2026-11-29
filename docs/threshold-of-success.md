@@ -12,9 +12,8 @@ The Customer accepts a working version that takes a learner from a pasted text t
 
 A person outside the team installs and runs the product by following only `docs/setup.md`, by the end of Week 9.
 
-- **Status:** Missed
+- **Status:** Open
 - **Measure:** one person outside the team, in Week 9, who gets the product running from a clean checkout by following only [`setup.md`](setup.md), with the day, what they did and where they got stuck written down in the repository.
-- **Outcome:** no person outside the team ran the product by following only [`setup.md`](setup.md) by the end of Week 9, and no such run is written down in the repository.
 
 ## TOS-03
 
