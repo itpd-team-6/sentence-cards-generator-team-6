@@ -139,6 +139,7 @@ A learner can set a daily limit of new and review cards and ask for more cards w
 - **Due:** 2026-11-29
 - **Sprint Backlog:** [the issues scheduled into SPRINT-09](https://github.com/itpd-team-6/sentence-cards-generator-team-6/milestone/7)
 - **Planned Velocity:** 8
+- **Actual Velocity:** 0; `US-10` (8 points) was not completed, and it returned to the product backlog with the other unfinished issues of `SPRINT-09`, each without a milestone.
 
 #### REL-09
 
