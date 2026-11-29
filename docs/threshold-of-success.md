@@ -4,15 +4,17 @@
 
 The Customer accepts a working version that takes a learner from a pasted text to studying generated cards, by the end of Week 9.
 
-- **Status:** Open
+- **Status:** Achieved
 - **Measure:** the Customer's recorded acceptance of `US-01`, `US-02` and `US-03`, each as a `DEC-nnn`, by the end of Week 9.
+- **Outcome:** the Customer accepted `US-02` and `US-03` on 2026-10-17 ([`DEC-011`](decisions.md#dec-011)) and `US-01` on 2026-10-24 ([`DEC-030`](decisions.md#dec-030)), so the three acceptances are recorded as decisions before the end of Week 9; on 2026-11-28 the Customer ran the three user acceptance tests on the production instance and said that each one passed ([`DEC-093`](decisions.md#dec-093), [`DEC-094`](decisions.md#dec-094), [`DEC-095`](decisions.md#dec-095)), and the interface has changed since the first acceptances.
 
 ## TOS-02
 
 A person outside the team installs and runs the product by following only `docs/setup.md`, by the end of Week 9.
 
-- **Status:** Open
+- **Status:** Missed
 - **Measure:** one person outside the team, in Week 9, who gets the product running from a clean checkout by following only [`setup.md`](setup.md), with the day, what they did and where they got stuck written down in the repository.
+- **Outcome:** no person outside the team ran the product by following only [`setup.md`](setup.md) by the end of Week 9, and no such run is written down in the repository.
 
 ## TOS-03
 
