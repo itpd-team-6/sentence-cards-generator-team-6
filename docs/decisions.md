@@ -1055,3 +1055,72 @@ The daily limits come before the audio.
 - **Source:** the Customer's answer in the team's group chat, after the Week 8 Sprint Review
 - **Why:** the team asked whether the daily limits come before the audio, because the audio was not discussed in the meeting and the daily limits were, and he answered yes.
   [`DEC-061`](#dec-061) ordered the texts and the improvements of the interface, then the authentication, then the audio and the mobile version, and does not place the daily limits.
+
+## DEC-093
+
+The Customer ran `UAT-01` on the production instance and it passed.
+
+- **Status:** Active
+- **Date:** 2026-11-28
+- **Made by:** Customer
+- **Source:** [the Week 9 Sprint Review](../reports/week-09/meeting-report.md#user-acceptance-tests)
+- **Why:** he read and ran the steps himself ("Um, I think I should read them by myself.", Customer, [00:08:56]), and he saw "Apfel and Katze are here" and that "Each has a German sentence that contains the word, and an English translation." (Customer, [00:13:10]).
+  When the team asked "Pass, fail, or you cannot tell?" (nataliamotand, [00:13:53]), he said "Uh, it passed." (Customer, [00:13:53]).
+
+## DEC-094
+
+The Customer ran `UAT-02` on the production instance and it passed.
+
+- **Status:** Active
+- **Date:** 2026-11-28
+- **Made by:** Customer
+- **Source:** [the Week 9 Sprint Review](../reports/week-09/meeting-report.md#user-acceptance-tests)
+- **Why:** he ran the steps himself and saw that after Add to today the product said "Order saved." ("And I see, if I Add to today, Order saved.", Customer, [00:19:51]).
+  He asked whether several cards can be added to the day at once, learned that it is for one card, and said "Okay, it's outside of this user acceptance test." (Customer, [00:20:13]), and then "Okay, I see that this test also passes." (Customer, [00:20:20]).
+
+## DEC-095
+
+The Customer ran `UAT-03` on the production instance and it passed.
+
+- **Status:** Active
+- **Date:** 2026-11-28
+- **Made by:** Customer
+- **Source:** [the Week 9 Sprint Review](../reports/week-09/meeting-report.md#user-acceptance-tests)
+- **Why:** he ran the steps himself and said "Yeah, I can confirm that I saw what was expected." (Customer, [00:26:52]), then "Yeah, so I think this test also passes." (Customer, [00:27:06]), and when the team asked whether it is accepted, pass or fail, "Uh, yeah, it's a pass." (Customer, [00:27:47]).
+  He also said that the wording of the test could be improved, because it tests two things that are not connected, and suggested "a continuous flow" (Customer, [00:25:45], [00:26:37]).
+
+## DEC-096
+
+At the handoff the Customer expects the repository, deployment instructions verified on a freshly created VM, and a README written for people outside the project.
+
+- **Status:** Active
+- **Date:** 2026-11-28
+- **Made by:** Customer
+- **Source:** [the Week 9 Sprint Review](../reports/week-09/meeting-report.md)
+- **Why:** he said "I expect to receive the repository." (Customer, [00:28:45]) and "it should stay available to me till the end of the course." (Customer, [00:28:50]), then asked for "the deployment instructions that are verified to be working on a freshly created VM" (Customer, [00:29:01]).
+  About the README he said "edited to target people coming from outside of the project, not to me." (Customer, [00:29:14]) and "It should rather be focused on general users." (Customer, [00:29:41]).
+  Asked whether the deployment instructions go in a separate document or in the repository, he said "They should be in the repository." (Customer, [00:30:20]).
+
+## DEC-097
+
+The Reorder box gets one daily limit field that selects that many cards, and how it treats a number smaller or larger than the cards due today is left to the team, which tells the Customer its choice and its reason.
+
+- **Status:** Active
+- **Date:** 2026-11-28
+- **Made by:** Customer
+- **Source:** [the Week 9 Sprint Review](../reports/week-09/meeting-report.md)
+- **Why:** he said "I can count them, but if there are a hundred cards, I won't count them." (Customer, [00:31:34]) and asked for a daily limit where "entering a number should select this number of cards in total" (Customer, [00:32:11]).
+  This refines [`DEC-091`](#dec-091), where he agreed to a number field in the Reorder box.
+  He described two ways, to only select that many cards, or to also move the other cards to later and add cards from later when the number is larger (Customer, [00:33:50], [00:34:26]), and said "I don't know which way is better" (Customer, [00:34:52]).
+  The team said it would implement one way and tell him the choice and the reasons (nataliamotand, [00:36:21]), and he answered "Yeah, if you prefer to implement it, yeah, go on." (Customer, [00:36:38]) and "If not, it's also okay, but just record the comment." (Customer, [00:36:38]).
+
+## DEC-098
+
+The ideas to show the English word in the list of cards and to highlight the word in the sentence and in its translation are documented and not built now.
+
+- **Status:** Active
+- **Date:** 2026-11-28
+- **Made by:** Customer
+- **Source:** [the Week 9 Sprint Review](../reports/week-09/meeting-report.md)
+- **Why:** he said "And the English word is missing here." (Customer, [00:37:10]), and about the team's idea of highlighting the word in the sentence and in the translation, "Yeah, I like your idea, but it's extra work." (Customer, [00:39:06]).
+  He added "it's important to document the ideas, but there is no need to implement them right now." (Customer, [00:39:29]).
