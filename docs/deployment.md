@@ -19,7 +19,7 @@ The product CI cannot deploy and cannot reach the VM, because it runs outside th
 ## The VM and how to reach it
 
 - **Machine:** one virtual machine from the university portal, with Ubuntu 24.04, 4 virtual CPUs, 4 GB of memory and a 60 GB disk.
-  Python 3.12, Node.js 22 and Git are installed on it.
+  Python 3.12, Node.js 22 and Git are installed on the team's VM; a new VM has no Node.js, so prepare it first, as [Prepare a new VM](#prepare-a-new-vm) says.
 - **Network:** the VM has an IPv4 address on the university network and no domain name.
   It answers only from the university network, on the `UniversityStudent` Wi-Fi or a campus machine.
   A VPN on the connecting computer must be off, because it hides the campus route.
@@ -39,6 +39,26 @@ The product CI cannot deploy and cannot reach the VM, because it runs outside th
 - **Check the route first:** `Test-NetConnection $env:VM_HOST -Port 22` in PowerShell must answer `TcpTestSucceeded : True` with the `Wi-Fi` interface.
 
 At least one member on campus runs the deployment, because the product CI and a home connection cannot reach the VM.
+
+## Prepare a new VM
+
+A new VM made from the portal template `Linux_Ubuntu_24.04_x64_EFI` has Python 3.12 and Git, and it has no Node.js, no npm and no `python3-venv` package.
+The `nodejs` package of Ubuntu 24.04 is version 18, and the product needs Node.js 22 or newer ([`setup.md`](setup.md#prerequisites)), so Node.js 22 comes from the NodeSource repository.
+Connect as in [The VM and how to reach it](#the-vm-and-how-to-reach-it) and run, as `root`:
+
+```bash
+export DEBIAN_FRONTEND=noninteractive
+apt-get update
+apt-get install -y python3-venv curl ca-certificates
+curl -fsSL https://deb.nodesource.com/setup_22.x | bash -
+apt-get install -y nodejs
+node --version
+npm --version
+```
+
+The `curl` line downloads an installer from NodeSource and runs it as `root`; read it first if the VM holds anything else.
+`node --version` must print `v22` or higher.
+Then continue with [Deploy by hand](#deploy-by-hand).
 
 ## Configuration
 
@@ -202,3 +222,30 @@ A deployment that fails its verification returns to the previous release:
 2. Restore the database file and the folder `libraries` that were copied before the update, because a new migration may have changed the files and the older code does not read them.
 3. Check out the previous release tag in the environment's copy of the code, rebuild it as in [`setup.md`](setup.md#install), and start it again.
 4. Verify it again, as in [Verify a deployment](#verify-a-deployment).
+
+## Verification on a freshly created VM
+
+The Customer asked for deployment instructions that are verified on a freshly created VM ([`DEC-096`](decisions.md#dec-096)).
+This is the record of that check.
+
+- **Date:** 2026-12-05.
+- **Checked by:** nataliamotand.
+- **The VM:** created in the university portal from the template `Linux_Ubuntu_24.04_x64_EFI`, with 4 virtual CPUs, 4 GB of memory and a 60 GB disk.
+  It reported Ubuntu 24.04.5, Python 3.12.3 and Git 2.43.0, and it had no Node.js, no npm and no `python3-venv`.
+- **What was followed:** [Prepare a new VM](#prepare-a-new-vm), then the steps of [Deploy by hand](#deploy-by-hand) for both environments at the release tag `v0.5.1` (commit `cb579c91795c74ba100c2c162c54742b2523a204`), with the install and the build of [`setup.md`](setup.md#install).
+- **Result:** both `systemd` services started, `/api/health` answered `{"status":"ok"}` on the ports `8001` and `8002`, and the product page opened from a campus machine on both.
+- **Core task, on staging:** a pasted German text, two marked words, and two cards with a sentence and a translation made through the language model, and a study session started with a card answered.
+- **Versions installed:** Node.js 22.23.5, npm 10.9.9, `fastapi` 0.165.1, `uvicorn` 0.55.0, and `opentelemetry-api` and `opentelemetry-sdk` 1.46.1.
+
+Found and fixed in the documents:
+
+- Node.js, npm and `python3-venv` were not on the new VM, and this page said they were; [Prepare a new VM](#prepare-a-new-vm) now says how to install them.
+- Ubuntu 24.04 has no `python` command, so [`setup.md`](setup.md#install) now creates the environment with `python3`.
+
+Not covered by this check:
+
+- The telemetry pipelines and the analytics and observability settings, which were left off (`ANALYTICS_ENABLED=false` and `OBSERVABILITY_ENABLED=false`).
+- The backup, the update and the roll back steps.
+- Whether `opentelemetry` 1.46.1 works with observability on, which [issue #372](https://github.com/itpd-team-6/sentence-cards-generator-team-6/issues/372) is about; the check ran with it off.
+- A core task run on production; only the page was opened there.
+- Separate language model keys: the one key of staging was used for both environments on this VM.

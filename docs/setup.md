@@ -2,12 +2,16 @@
 
 How to install, configure and run the product on a local machine, and how to run its checks and tests.
 The commands were tested on Linux with Python 3.13 and Node.js 22, and on Windows with Python 3.11 and Node.js 24.
+The install, the build and the run were also tested on a new Ubuntu 24.04 virtual machine with Python 3.12 and Node.js 22, as the [verification record](deployment.md#verification-on-a-freshly-created-vm) says.
 
 ## Prerequisites
 
 - Git.
 - Python 3.11 or newer, with `pip` and `venv`.
 - Node.js 22 or newer, with `npm`.
+
+On Ubuntu and Debian the `venv` module is in the package `python3-venv`, which a new machine may not have, and the `nodejs` package of Ubuntu 24.04 is version 18, which is too old.
+[Prepare a new VM](deployment.md#prepare-a-new-vm) shows how to install both.
 
 ## Install
 
@@ -22,7 +26,7 @@ The commands were tested on Linux with Python 3.13 and Node.js 22, and on Window
 
    ```bash
    cd backend
-   python -m venv .venv
+   python3 -m venv .venv
    source .venv/bin/activate
    pip install -r requirements.txt
    cd ..
