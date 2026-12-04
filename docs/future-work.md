@@ -28,7 +28,7 @@ The open issues are on the [Issues page of the repository](https://github.com/it
 
 ## Ideas to document and not to build now
 
-The Customer said that it is important to document these ideas and that there is no need to implement them right now ([`DEC-098`](decisions.md#dec-098)).
+The Customer said that it is important to document the ideas, and that there is no need to implement them right now, after he and the team talked about these two ([`DEC-098`](decisions.md#dec-098)).
 
 - Show the English word in the list of cards.
 - Highlight the word in the sentence and in its translation.
