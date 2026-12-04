@@ -233,9 +233,11 @@ This is the record of that check.
 - **The VM:** created in the university portal from the template `Linux_Ubuntu_24.04_x64_EFI`, with 4 virtual CPUs, 4 GB of memory and a 60 GB disk.
   It reported Ubuntu 24.04.5, Python 3.12.3 and Git 2.43.0, and it had no Node.js, no npm and no `python3-venv`.
 - **What was followed:** [Prepare a new VM](#prepare-a-new-vm), then the steps of [Deploy by hand](#deploy-by-hand) for both environments at the release tag `v0.5.1` (commit `cb579c91795c74ba100c2c162c54742b2523a204`), with the install and the build of [`setup.md`](setup.md#install).
-- **Result:** both `systemd` services started, `/api/health` answered `{"status":"ok"}` on the ports `8001` and `8002`, and the product page opened from a campus machine on both.
+- **Result:** both `systemd` services started, `/api/health` answered `{"status":"ok"}` on the ports `8001` and `8002`, and the product page opened from a computer on the university network on both.
 - **Core task, on staging:** a pasted German text, two marked words, and two cards with a sentence and a translation made through the language model, and a study session started with a card answered.
 - **Versions installed:** Node.js 22.23.5, npm 10.9.9, `fastapi` 0.165.1, `uvicorn` 0.55.0, and `opentelemetry-api` and `opentelemetry-sdk` 1.46.1.
+- **Connection:** the check was made from a computer with a VPN client running, and the VM answered.
+  The rule in [The VM and how to reach it](#the-vm-and-how-to-reach-it) that a VPN must be off was not changed, because the check did not find when a VPN stops the VM from answering.
 
 Found and fixed in the documents:
 

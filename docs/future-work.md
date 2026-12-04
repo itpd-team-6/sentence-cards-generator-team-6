@@ -24,6 +24,7 @@ The open issues are on the [Issues page of the repository](https://github.com/it
   The Customer asked for a field where typing a number selects that many cards in total, with the cards due today first and then the later ones ([`DEC-091`](decisions.md#dec-091), [`DEC-097`](decisions.md#dec-097)).
   The team's choice is that the number only selects cards and moves no other card to a later day ([`DEC-099`](decisions.md#dec-099)).
   No released version has it, as the [changelog](../CHANGELOG.md) shows.
+  The Reorder box does have a "Study ahead" number for the cards due later, and this field is not that one.
 
 ## Ideas to document and not to build now
 
