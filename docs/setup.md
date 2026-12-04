@@ -87,6 +87,7 @@ The default `LLM_BASE_URL` in `.env.example` is Google's Gemini endpoint, so the
    `gemini-3.5-flash-lite` is the model the team tested with, and `LLM_BASE_URL` is the default from `.env.example`.
    Model names and the free quota change over time, so check the current model name on Google's model list (<https://ai.google.dev/gemini-api/docs/models>) and the current free quota on Google's pricing page (<https://ai.google.dev/gemini-api/docs/pricing>).
    At the time of writing, Google's pricing page lists Gemini 3.5 Flash-Lite as "Free of charge" in its Free Tier.
+   The deployment on the university VM uses another provider, because the Gemini endpoint refuses that machine's address; see [The language model provider](deployment.md#the-language-model-provider).
 
 3. Keep your key secret.
    `.env` is in `.gitignore` and is never committed; do not put a real key anywhere in the repository.
