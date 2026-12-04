@@ -27,7 +27,7 @@ The private values are in the Week 10 Moodle wrapper, under `## For customer`.
 - **Audio, daily limits, a mobile version that works offline and sign-in are not built.**
   [docs/future-work.md](docs/future-work.md) lists each one with the decision it comes from.
 - **The Reorder box has no field that limits the cards due today.**
-  How such a field should work is an open question ([`DEC-097`](docs/decisions.md#dec-097)).
+  The Customer asked for one, and the rule the team chose is recorded and not built ([`DEC-097`](docs/decisions.md#dec-097), [`DEC-099`](docs/decisions.md#dec-099)).
 - **The deployment instructions were not verified on a freshly created VM.**
   The Customer asked for this ([`DEC-096`](docs/decisions.md#dec-096)).
 - **There is no hosted copy after the handoff.**

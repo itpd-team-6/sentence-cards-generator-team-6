@@ -18,8 +18,12 @@ The open issues are on the [Issues page of the repository](https://github.com/it
   Its first version is released as an installable file on GitHub ([`DEC-050`](decisions.md#dec-050)).
   The teacher side of the product and the teacher review (`US-05`) are not built, and this version takes their place.
 - **Sign-in.**
-  Whether the product asks for a login when it opens is an open question of the Week 9 review, and the follow-up the Customer accepted was to document it as future work ([meeting report](../reports/week-09/meeting-report.md#open-questions)).
+  Whether the product asks for a login when it opens is an open question of the Week 9 review, and the follow-up recorded in the meeting report is to document it as future work ([meeting report](../reports/week-09/meeting-report.md#open-questions)).
   The answer decides whether accounts are needed for the offline mobile version, and how the product shows that the learner is not connected.
+- **The number field of the Reorder box.**
+  The Customer asked for a field where typing a number selects that many cards in total, with the cards due today first and then the later ones ([`DEC-091`](decisions.md#dec-091), [`DEC-097`](decisions.md#dec-097)).
+  The team's choice is that the number only selects cards and moves no other card to a later day ([`DEC-099`](decisions.md#dec-099)).
+  No released version has it, as the [changelog](../CHANGELOG.md) shows.
 
 ## Ideas to document and not to build now
 
@@ -32,8 +36,6 @@ The Customer said that it is important to document these ideas and that there is
 
 These questions come from the [Week 9 meeting report](../reports/week-09/meeting-report.md#open-questions).
 
-- **The number field of the Reorder box.**
-  When the learner types a number smaller than the cards due today, does the product only select that many cards or also move the others to later, and what happens when the number is larger ([`DEC-097`](decisions.md#dec-097))?
 - **The time of day of a due card.**
   Does a card come back at the same hour of the day in the time zone where the learner is, or at the start of that day, and does the queue store and show the time ([issue #183](https://github.com/itpd-team-6/sentence-cards-generator-team-6/issues/183))?
 - **The flow of making a deck.**
