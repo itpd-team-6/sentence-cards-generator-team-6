@@ -5,6 +5,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.5.1](https://github.com/itpd-team-6/sentence-cards-generator-team-6/releases/tag/v0.5.1) - 2026-12-04
+
+### Added
+
+- The script of the six steps test of the meaning records, `backend/scripts/eval_fr009_sixsteps.py`, which the team runs by hand and which changes nothing for the learner.
+
+### Changed
+
+- No change to the product the learner uses: this release is the handoff release and also adds documentation, such as the records of the Week 9 Sprint Review.
+
 ## [0.5.0](https://github.com/itpd-team-6/sentence-cards-generator-team-6/releases/tag/v0.5.0) - 2026-11-29
 
 ### Added
