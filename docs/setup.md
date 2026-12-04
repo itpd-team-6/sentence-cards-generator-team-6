@@ -2,7 +2,8 @@
 
 How to install, configure and run the product on a local machine, and how to run its checks and tests.
 The commands were tested on Linux with Python 3.13 and Node.js 22, and on Windows with Python 3.11 and Node.js 24.
-The install, the build and the run were also tested on a new Ubuntu 24.04 virtual machine with Python 3.12 and Node.js 22, as the [verification record](deployment.md#verification-on-a-freshly-created-vm) says.
+The install and the build were also tested on a new Ubuntu 24.04 virtual machine with Python 3.12 and Node.js 22, and the product was run there as a service, as the [verification record](deployment.md#verification-on-a-freshly-created-vm) says.
+The checks and tests of this page were not run there.
 
 ## Prerequisites
 
