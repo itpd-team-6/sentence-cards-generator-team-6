@@ -47,7 +47,6 @@ The test's instrumentation reuses the events `text_saved`, `cards_generated`, `c
 On 2026-11-15 `nataliamotand` ran a test session on staging with the code `P-99` and read its four events from the analytics backend; the query, the rows and what was not checked are in [the verification record](instrumentation-verification.md).
 
 The consent records, the identity mapping, the raw notes and the filtered export of the instrumentation will be in the private usability data repository, and the recordings in the team's cloud folder, whose link is in the Moodle submission (both were deleted on 2026-12-05).
-The repository link is excluded from the link check in [.lycheeignore](../../.lycheeignore), because the repository needs authentication and the link was opened by hand, signed in, on 2026-11-14.
 The Customer can open the private repository and the recordings folder.
 The public record is the test record, the surveys, the consent template, the session notes and the results, and it carries no participant identity.
 
