@@ -1137,3 +1137,66 @@ The number field of the Reorder box will select that many cards in total and mov
   The team chose the first way he described, which follows his own words and moves no card that the learner did not ask for.
   The cards due today come first and then the cards due later, as in [`DEC-091`](#dec-091).
   The team did not build it, because `US-10` was not completed in `SPRINT-09` ([project plan](project-plan.md#sprint-09)).
+
+## DEC-100
+
+The Customer accepts the product released as `v0.5.1`, as handed over.
+
+- **Status:** Active
+- **Date:** 2026-12-05
+- **Made by:** Customer
+- **Source:** [the Week 10 meeting report](../reports/week-10/meeting-report.md)
+- **Why:** after the written handoff, the team asked "do you accept the product released as v0.5.1 as handed over?" (nataliamotand, group chat, 17:05 Moscow time) and he answered "Yes, I accept it" (Customer, group chat, 17:40 Moscow time).
+
+## DEC-101
+
+The handoff of the release is given in writing in the group chat, and not in a live meeting.
+
+- **Status:** Active
+- **Date:** 2026-12-05
+- **Made by:** Customer
+- **Source:** [the Week 10 meeting report](../reports/week-10/meeting-report.md)
+- **Why:** the team told him that it could not hold the planned handoff meeting and asked whether it could do the handoff in the chat instead (nataliamotand, group chat, 01:39 Moscow time), and he answered "Okay, this works for me" (Customer, group chat, 01:41 Moscow time).
+
+## DEC-102
+
+The handoff package is sufficient, and the three acceptance tests are not run again in `SPRINT-10`.
+
+- **Status:** Active
+- **Date:** 2026-12-05
+- **Made by:** Customer
+- **Source:** [the Week 10 meeting report](../reports/week-10/meeting-report.md)
+- **Why:** he said "The handoff package is sufficient." (Customer, group chat, 17:38 Moscow time).
+  The team had told him that it was not asking him to run the acceptance tests again and would send the steps if he wanted to, and he answered "I'll assume that there were no significant regressions and rely on the results obtained last time" (Customer, group chat, 17:38 Moscow time).
+  The results of last time are in [`DEC-093`](#dec-093), [`DEC-094`](#dec-094) and [`DEC-095`](#dec-095).
+
+## DEC-103
+
+`TOS-02` is recorded as not met as written, with the check on a freshly created virtual machine as its evidence.
+
+- **Status:** Active
+- **Date:** 2026-12-05
+- **Made by:** Customer
+- **Source:** [the Week 10 meeting report](../reports/week-10/meeting-report.md)
+- **Why:** the team told him that no person outside the team followed only the setup guide, that a member of the team followed the deployment instructions step by step on a freshly created virtual machine ([the record](deployment.md#verification-on-a-freshly-created-vm)), and suggested to record the goal as not met as written, with this check as its evidence, and to let a person of his choice follow only the setup guide later and tell the team the result (nataliamotand, group chat, 17:04 Moscow time).
+  He answered "I agree with your suggestion" (Customer, group chat, 17:39 Moscow time).
+
+## DEC-104
+
+The demonstration in the final pitch settles `TOS-04`.
+
+- **Status:** Active
+- **Date:** 2026-12-05
+- **Made by:** Customer
+- **Source:** [the Week 10 meeting report](../reports/week-10/meeting-report.md)
+- **Why:** the team asked "does the demonstration in our final pitch settle the goal, or do you want something else?" (nataliamotand, group chat, 17:04 Moscow time) and he answered "Yes, it has settled this goal" (Customer, group chat, 17:39 Moscow time).
+
+## DEC-105
+
+The university virtual machine is shut down after the handoff and is not kept running.
+
+- **Status:** Active
+- **Date:** 2026-12-05
+- **Made by:** Customer
+- **Source:** [the Week 10 meeting report](../reports/week-10/meeting-report.md)
+- **Why:** the team told him that the virtual machine will be shut down after the handoff, as the handoff package says, and asked him to say if he needed it kept running (nataliamotand, group chat, 17:05 Moscow time), and he answered "No need to keep it running" (Customer, group chat, 17:40 Moscow time).

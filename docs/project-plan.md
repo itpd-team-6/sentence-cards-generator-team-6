@@ -160,8 +160,20 @@ The Customer takes over the product released as the MVP on the protected tag v0.
 - **Due:** 2026-12-06
 - **Sprint Backlog:** [the issues scheduled into SPRINT-10](https://github.com/itpd-team-6/sentence-cards-generator-team-6/milestone/8)
 - **Planned Velocity:** 0
+- **Actual Velocity:** 0; `SPRINT-10` was a task sprint, so the work on the release, the handoff package, the reports and the closing of the repository counts no story points.
+
+`SPRINT-10` is the last sprint, and there is no later sprint.
 
 #### REL-10
+
+- **Released:** [v0.5.1](https://github.com/itpd-team-6/sentence-cards-generator-team-6/releases/tag/v0.5.1) on 2026-12-04.
+- **Checked QRs:** None
+
+  The [testing plan](#quality-requirement-testing-plan) carries each test's result.
+
+- **Checked UATs:** None
+
+  The Customer did not run the acceptance tests again in [SPRINT-10](#sprint-10), see [DEC-102](decisions.md#dec-102).
 
 ## Quality Requirement Testing Plan
 

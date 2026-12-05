@@ -2,11 +2,11 @@
 
 ## The Tests
 
-| Test              | Journey                                    | Status | SPRINT-09                             | SPRINT-10       |
-| ----------------- | ------------------------------------------ | ------ | ------------------------------------- | --------------- |
-| [UAT-01](#uat-01) | Make cards from a pasted text              | Active | Pass, [DEC-093](decisions.md#dec-093) | Not yet defined |
-| [UAT-02](#uat-02) | Study the cards of the day and study ahead | Active | Pass, [DEC-094](decisions.md#dec-094) | Not yet defined |
-| [UAT-03](#uat-03) | Find cards and organize them in decks      | Active | Pass, [DEC-095](decisions.md#dec-095) | Not yet defined |
+| Test              | Journey                                    | Status | SPRINT-09                             | SPRINT-10                                |
+| ----------------- | ------------------------------------------ | ------ | ------------------------------------- | ---------------------------------------- |
+| [UAT-01](#uat-01) | Make cards from a pasted text              | Active | Pass, [DEC-093](decisions.md#dec-093) | Not run, [DEC-102](decisions.md#dec-102) |
+| [UAT-02](#uat-02) | Study the cards of the day and study ahead | Active | Pass, [DEC-094](decisions.md#dec-094) | Not run, [DEC-102](decisions.md#dec-102) |
+| [UAT-03](#uat-03) | Find cards and organize them in decks      | Active | Pass, [DEC-095](decisions.md#dec-095) | Not run, [DEC-102](decisions.md#dec-102) |
 
 ## UAT-01
 
