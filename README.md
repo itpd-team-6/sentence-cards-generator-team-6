@@ -18,6 +18,20 @@ Paste a text, mark the words you do not know, and the product asks a language mo
 - **Keeps your texts.**
   Each saved text lists its marked words and its cards, and a text can be archived and restored.
 
+## Screenshots
+
+Making cards from a pasted text: the learner marks the words, and the product makes a card with a sentence and its translation for each one.
+
+![The cards of a text: for each marked word, a German sentence with its English translation, and the message that the text was saved and 2 cards were made in 1 deck](docs/images/readme-make-cards.png)
+
+Studying the cards of the day: each answer button shows when the card comes back.
+
+![A study session: a German sentence with the word highlighted, its English translation, and the buttons Again, Hard, Good and Easy, each with the time when the card comes back](docs/images/readme-study.png)
+
+Finding the cards and organizing them in decks: the learner searches the cards and filters them by deck, text or status.
+
+![The page Your cards: a search box, filters by deck, text and status, and the list of cards with their sentences](docs/images/readme-cards.png)
+
 ## Run it
 
 There is no public hosted copy of the product, so you run your own.
