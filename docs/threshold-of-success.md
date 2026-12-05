@@ -12,8 +12,9 @@ The Customer accepts a working version that takes a learner from a pasted text t
 
 A person outside the team installs and runs the product by following only `docs/setup.md`, by the end of Week 9.
 
-- **Status:** Open
+- **Status:** Missed
 - **Measure:** one person outside the team, in Week 9, who gets the product running from a clean checkout by following only [`setup.md`](setup.md), with the day, what they did and where they got stuck written down in the repository.
+- **Outcome:** no person outside the team followed only [`setup.md`](setup.md) by the end of Week 9; on 2026-12-05 a member of the team followed the deployment instructions step by step on a freshly created virtual machine, recorded in [the deployment guide](deployment.md#verification-on-a-freshly-created-vm), and the Customer agreed to record the goal as not met as written, with that check as its evidence ([`DEC-103`](decisions.md#dec-103)); he may choose a person to follow only the setup guide later and tell the team the result.
 
 ## TOS-03
 
@@ -27,8 +28,9 @@ A person outside the team uses the product from a pasted text to studying the ca
 
 The core features are demonstrated in the working application, with no mockups, at the final project defense.
 
-- **Status:** Open
+- **Status:** Achieved
 - **Measure:** the demonstration of the product at the final project defense, in Week 11, run on the working application and covering `US-01`, `US-02` and `US-03`.
+- **Outcome:** on 2026-12-05 the Customer said that the demonstration in the final pitch settles the goal ([`DEC-104`](decisions.md#dec-104)).
 
 ## Failure And Success Statements
 
