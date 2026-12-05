@@ -1124,3 +1124,16 @@ The ideas to show the English word in the list of cards and to highlight the wor
 - **Source:** [the Week 9 Sprint Review](../reports/week-09/meeting-report.md)
 - **Why:** he said "And the English word is missing here." (Customer, [00:37:10]), and about the team's idea of highlighting the word in the sentence and in the translation, "Yeah, I like your idea, but it's extra work." (Customer, [00:39:06]).
   He added "it's important to document the ideas, but there is no need to implement them right now." (Customer, [00:39:29]).
+
+## DEC-099
+
+The number field of the Reorder box will select that many cards in total and move no other card to a later day, and the team records this choice without building it.
+
+- **Status:** Active
+- **Date:** 2026-12-05
+- **Made by:** Team
+- **Source:** [`DEC-097`](#dec-097)
+- **Why:** the Customer asked for a field where "entering a number should select this number of cards in total" (Customer, [00:32:11]), said "I don't know which way is better" (Customer, [00:34:52]) about also moving the other cards to later, and said that if the team did not implement it, "just record the comment" (Customer, [00:36:38]).
+  The team chose the first way he described, which follows his own words and moves no card that the learner did not ask for.
+  The cards due today come first and then the cards due later, as in [`DEC-091`](#dec-091).
+  The team did not build it, because `US-10` was not completed in `SPRINT-09` ([project plan](project-plan.md#sprint-09)).

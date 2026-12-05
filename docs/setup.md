@@ -2,12 +2,17 @@
 
 How to install, configure and run the product on a local machine, and how to run its checks and tests.
 The commands were tested on Linux with Python 3.13 and Node.js 22, and on Windows with Python 3.11 and Node.js 24.
+The install and the build were also tested on a new Ubuntu 24.04 virtual machine with Python 3.12 and Node.js 22, and the product was run there as a service, as the [verification record](deployment.md#verification-on-a-freshly-created-vm) says.
+The checks and tests of this page were not run there.
 
 ## Prerequisites
 
 - Git.
 - Python 3.11 or newer, with `pip` and `venv`.
 - Node.js 22 or newer, with `npm`.
+
+On Ubuntu and Debian the `venv` module is in the package `python3-venv`, which a new machine may not have, and the `nodejs` package of Ubuntu 24.04 is version 18, which is too old.
+[Prepare a new VM](deployment.md#prepare-a-new-vm) shows how to install both.
 
 ## Install
 
@@ -22,7 +27,7 @@ The commands were tested on Linux with Python 3.13 and Node.js 22, and on Window
 
    ```bash
    cd backend
-   python -m venv .venv
+   python3 -m venv .venv
    source .venv/bin/activate
    pip install -r requirements.txt
    cd ..
@@ -87,6 +92,7 @@ The default `LLM_BASE_URL` in `.env.example` is Google's Gemini endpoint, so the
    `gemini-3.5-flash-lite` is the model the team tested with, and `LLM_BASE_URL` is the default from `.env.example`.
    Model names and the free quota change over time, so check the current model name on Google's model list (<https://ai.google.dev/gemini-api/docs/models>) and the current free quota on Google's pricing page (<https://ai.google.dev/gemini-api/docs/pricing>).
    At the time of writing, Google's pricing page lists Gemini 3.5 Flash-Lite as "Free of charge" in its Free Tier.
+   The deployment on the university VM uses another provider, because the Gemini endpoint refuses that machine's address; see [The language model provider](deployment.md#the-language-model-provider).
 
 3. Keep your key secret.
    `.env` is in `.gitignore` and is never committed; do not put a real key anywhere in the repository.

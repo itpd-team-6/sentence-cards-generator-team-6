@@ -155,9 +155,11 @@ A learner can set a daily limit of new and review cards and ask for more cards w
 
 ### SPRINT-10
 
-Provisional goal: The Customer takes over the deployed product on a tagged release, with the handoff package.
+The Customer takes over the product released as the MVP on the protected tag v0.5.1 and deployed on the university VM, with the handoff package and its limitations documented.
 
 - **Due:** 2026-12-06
+- **Sprint Backlog:** [the issues scheduled into SPRINT-10](https://github.com/itpd-team-6/sentence-cards-generator-team-6/milestone/8)
+- **Planned Velocity:** 0
 
 #### REL-10
 
