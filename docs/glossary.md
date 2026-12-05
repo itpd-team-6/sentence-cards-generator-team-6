@@ -178,7 +178,7 @@ A participant's durable agreement before a session to the participation, recordi
 
 ### Recording
 
-The private record of a participant's usability session, kept in the team's cloud folder with instructor access until deletion after grading.
+The private record of a participant's usability session, kept in the team's cloud folder with instructor access until it was deleted on 2026-12-05.
 
 **Defined by:** [the UT-01 consent and data map](usability-tests/ut-01/README.md#consent-and-data) and [the consent template](usability-tests/ut-01/consent.md).
 

@@ -44,7 +44,7 @@ The sanitized notes of each session are in [sessions](../../docs/usability-tests
 | [Finding 4](../../docs/usability-tests/ut-01/results.md#finding-4)        | Major    | [issue #323](https://github.com/itpd-team-6/sentence-cards-generator-team-6/issues/323) | `SPRINT-08`, moved to `SPRINT-09` at the sprint close |
 | [Findings 2, 5 and 6](../../docs/usability-tests/ut-01/results.md#triage) | Minor    | None, for the reasons in the triage                                                     | See triage                                            |
 
-The consent records, the identity mapping, the transcripts of the recordings and the export of the events of the sessions are in the [private usability data repository](https://github.com/itpd-team-6/sentence-cards-generator-team-6-usability-data), and the recordings are in the team's cloud folder, whose link is in the Moodle submission.
+The consent records, the identity mapping, the transcripts of the recordings and the export of the events of the sessions are in the private usability data repository, and the recordings are in the team's cloud folder, whose link is in the Moodle submission (both were deleted on 2026-12-05).
 The observation notes were taken on paper, in a notebook, and hold only the SEQ and SUS answers and the start and end times of the tasks of each participant, whose values are in the [results](../../docs/usability-tests/ut-01/results.md), so the notebook was not uploaded.
 The public record carries no participant identity.
 
