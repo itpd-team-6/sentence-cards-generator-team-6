@@ -77,7 +77,7 @@ The events the product already records cover the main task from the moment the t
 The time to find and copy the text happens outside the product, so the observer records it.
 During a session they carry `source=usability-test` and the participant code `P-nn`, so each session is read from the events it produced.
 The second task, and the place where each different sentence was got, are read from the observation.
-The instrumentation collects no personal data, runs on the staging deployment and never on production, and its filtered export goes to the private repository.
+The instrumentation collects no personal data, runs on the staging deployment and never on production, and its filtered export went to the private usability data repository, which was deleted on 2026-12-05.
 It is implemented in issue [#278](https://github.com/itpd-team-6/sentence-cards-generator-team-6/issues/278).
 It was verified on the staging deployment before the first counted session, and the check is recorded in [the Week 7 instrumentation verification](../../../reports/week-07/instrumentation-verification.md).
 
@@ -130,8 +130,8 @@ The staging deployment on the university VM, reached from the university network
 ## Consent And Data
 
 Every counted session has a durable consent recorded before it, and the public template is `consent.md`.
-The consent records, the identity mapping, the raw notes and the filtered export of the instrumentation are in the [private usability data repository](https://github.com/itpd-team-6/sentence-cards-generator-team-6-usability-data), which the link check excludes because it needs authentication.
-The recordings are in the team's cloud folder, and the link is in the Moodle submission and not in this repository.
+The consent records, the identity mapping, the raw notes and the filtered export of the instrumentation were in the private usability data repository, which was deleted on 2026-12-05.
+The recordings were in the team's cloud folder, which was deleted on 2026-12-05, and the link was in the Moodle submission and not in this repository.
 The public evidence is this record, the surveys, the consent template, the session notes and the results.
 
 ## Evidence Map
@@ -141,8 +141,8 @@ The public evidence is this record, the surveys, the consent template, the sessi
 | The record, the surveys and the consent template | `docs/usability-tests/ut-01/`                              |
 | The sanitized session notes                      | `docs/usability-tests/ut-01/sessions/`                     |
 | The results and the findings                     | `docs/usability-tests/ut-01/results.md`                    |
-| The consent records and the identity mapping     | the private usability data repository                      |
-| The raw notes and the filtered export            | the private usability data repository                      |
-| The recordings                                   | the team's cloud folder, linked from the Moodle submission |
+| The consent records and the identity mapping     | the private usability data repository (deleted 2026-12-05) |
+| The raw notes and the filtered export            | the private usability data repository (deleted 2026-12-05) |
+| The recordings                                   | the team's cloud folder (deleted 2026-12-05)               |
 
 The results are in [results.md](results.md).
