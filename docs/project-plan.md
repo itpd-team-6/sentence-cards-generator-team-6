@@ -162,7 +162,7 @@ The Customer takes over the product released as the MVP on the protected tag v0.
 - **Planned Velocity:** 0
 - **Actual Velocity:** 0; `SPRINT-10` was a task sprint, so the work on the release, the handoff package, the reports and the closing of the repository counts no story points.
 
-`SPRINT-10` is the last sprint, and there is no later sprint.
+`SPRINT-10` is the last sprint, and there is no later sprint, so the unfinished work remains open in the unscheduled product backlog.
 
 #### REL-10
 
